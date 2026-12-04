@@ -1,6 +1,12 @@
 # Vexor — What's new
 
-## 2026.12.04.4 — Log shippers: ingest token no longer shown in clear text
+## 2026.12.04.4 — Log shippers: deploy address fixed, token masked
+
+### Fixed
+- A log agent deployed from **Log shippers → Deploy** could be told to
+  send its logs to the Vexor server's bare host name, which the monitored
+  server often cannot look up, so no logs arrived. It now uses the same
+  address you use to open Vexor. Redeploy agents that never reported in.
 
 ### Changed
 - The log ingest token is now masked everywhere on **Log shippers**: in the
