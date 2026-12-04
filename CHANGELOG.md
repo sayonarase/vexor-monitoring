@@ -1,5 +1,17 @@
 # Vexor — What's new
 
+## 2026.12.04.7 — Security updates: log agent, Windows agent, build tools
+
+### Security
+- The log agent (Vector) is updated to 0.63.0. Redeploy, or run a package
+  upgrade, to get it on monitored servers.
+- The Windows agent (NSClient++) is updated to 0.28.1, which ships a newer
+  OpenSSL. Tested against a Windows Server with SQL Server: every check
+  gives the same result as before. Push the agent again from **Agents →
+  Deploy** to upgrade existing hosts.
+- The web interface is rebuilt with a patched build dependency
+  (cross-spawn) and Node.js 24.23.0.
+
 ## 2026.12.04.6 — Upgrades now update an outdated web server config
 
 ### Fixed
