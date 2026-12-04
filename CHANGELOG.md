@@ -1,5 +1,13 @@
 # Vexor — What's new
 
+## 2026.12.04.4 — Log shippers: ingest token no longer shown in clear text
+
+### Changed
+- The log ingest token is now masked everywhere on **Log shippers**: in the
+  Deploy form (with a reveal icon) and in the manual install commands. The
+  copy buttons still copy the real token, so nothing changes when you paste
+  a command.
+
 ## 2026.12.04.3 — SQL Server: why is health degraded?
 
 ### Changed
