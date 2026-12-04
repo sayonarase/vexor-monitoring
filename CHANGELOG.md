@@ -1,5 +1,26 @@
 # Vexor — What's new
 
+## 2026.12.04.2 — Log shipper: deploy to Windows from the GUI
+
+### Added
+- **Log shippers → Deploy** can now install the log agent on Windows over
+  SMB, the same way as the NSClient++ push: pick the host and an admin
+  credential and Vexor uploads and installs everything. Nothing has to be
+  run by hand on the server.
+
+### Changed
+- The Windows log agent is now Vector 0.62 (was 0.55). Vexor serves the
+  package itself with a pinned checksum, and redeploying upgrades hosts that
+  run an older version.
+
+### Fixed
+- Installing the log agent on Linux failed because Vector's old package
+  repository was shut down. The installer now uses the vendor's current
+  repository and moves hosts that already have Vector over to it when you
+  redeploy.
+- Windows event log channels with `/` in the name (for example
+  `Microsoft-Windows-.../Operational`) were treated as files.
+
 ## 2026.12.04.1 — SQL Server: top queries per database
 
 ### Fixed
