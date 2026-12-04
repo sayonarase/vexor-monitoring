@@ -1,5 +1,17 @@
 # Vexor — What's new
 
+## 2026.12.04.3 — SQL Server: why is health degraded?
+
+### Changed
+- **Server health** in the SQL Server view now lists why it is Degraded or
+  Critical: each metric over its limit, its value, the threshold and what it
+  means. Every metric card has an info icon with the same explanation.
+- **Runnable tasks** warned at a single waiting task, which is normal on a
+  busy server. The limit is now one waiting task per CPU (critical at four
+  per CPU), so a 16-CPU server warns at 16.
+- Blocked sessions now count towards the health verdict, matching the red
+  Blocking tile.
+
 ## 2026.12.04.2 — Log shipper: deploy to Windows from the GUI
 
 ### Added
