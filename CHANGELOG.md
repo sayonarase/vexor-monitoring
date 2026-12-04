@@ -1,5 +1,10 @@
 # Vexor — What's new
 
+## 2026.12.04.5 — Log shippers: choose the address agents send to
+
+### Changed
+- The log shipper deploy form now shows the Vexor URL that will be written to the agent. It defaults to the server's IP address (or the configured public URL) and can be changed, for example to a hostname behind a reverse proxy. Invalid URLs are rejected.
+
 ## 2026.12.04.4 — Log shippers: deploy address fixed, token masked
 
 ### Fixed
