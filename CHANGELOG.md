@@ -1,5 +1,16 @@
 # Vexor — What's new
 
+## 2026.12.04.1 — SQL Server: top queries per database
+
+### Fixed
+- **Queries & IO** in the SQL Server database view showed no top queries.
+  Statements sent by applications (ad hoc and prepared) were stored without a
+  database, and only the server-wide top 10 was collected. Each query now
+  carries its database, and every database's own five heaviest queries are
+  collected too. The server overview and Compare A/B still show only the
+  server-wide top list. New snapshots are needed, so data appears about a
+  minute after upgrading.
+
 ## 2026.11.28.1 — VictoriaLogs 1.55.0 and dependency updates
 
 ### Changed
