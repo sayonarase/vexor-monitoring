@@ -11,6 +11,10 @@
   server-wide top list. New snapshots are needed, so data appears about a
   minute after upgrading.
 
+### New
+- A copy button next to each SQL statement in the SQL Server views (top
+  queries, blocking and active requests, Compare A/B).
+
 ## 2026.11.28.1 — VictoriaLogs 1.55.0 and dependency updates
 
 ### Changed
