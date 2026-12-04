@@ -1,5 +1,15 @@
 # Vexor — What's new
 
+## 2026.12.04.10 — OpenVMS: five new checks
+
+### New
+- OpenVMS hosts get five new checks: system clock (time skew and
+  uncertainty), crash dump configuration, SSH sessions, security audit
+  (audit server running and auditing enabled) and cluster membership
+  (quorum, votes, members).
+- Existing OpenVMS hosts get the new checks automatically after the
+  upgrade.
+
 ## 2026.12.04.9 — Library updates
 
 ### Security
