@@ -1,5 +1,18 @@
 # Vexor — What's new
 
+## 2026.12.04.8 — OpenVMS: smarter security log, no lost OPCOM messages
+
+### Improved
+- OpenVMS security audit events now carry a type (login failure, break-in,
+  account change, privilege use, system time, and so on). Only break-in
+  alarms are critical; login failures are now warnings.
+- A failed SSH login that OpenVMS journals twice is now shown once.
+- OPCOM messages are no longer lost when many arrive between polls or when
+  OPERATOR.LOG is switched to a new version.
+
+### Fixed
+- The username was empty on OpenVMS audit events.
+
 ## 2026.12.04.7 — Security updates: log agent, Windows agent, build tools
 
 ### Security
