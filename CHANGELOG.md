@@ -1,5 +1,13 @@
 # Vexor — What's new
 
+## 2026.12.04.9 — Library updates
+
+### Security
+- The server, the web interface and the OpenVMS bridge are updated to the
+  latest library versions, including cryptography 51 (used for TLS,
+  passwords and stored secrets). No known vulnerabilities remain in the
+  shipped libraries.
+
 ## 2026.12.04.8 — OpenVMS: smarter security log, no lost OPCOM messages
 
 ### Improved
