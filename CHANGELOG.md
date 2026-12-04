@@ -1,5 +1,16 @@
 # Vexor — What's new
 
+## 2026.12.04.6 — Upgrades now update an outdated web server config
+
+### Fixed
+- On some older installs the web server config had been rewritten by an
+  early setup script. Package upgrades then never replaced it, so new rules
+  were missing — log agents got "Not Found" and no logs arrived. Upgrading
+  now installs the current config when the old one has no local changes
+  (a backup is kept, and the old file is restored if the new one fails the
+  config test). A config you have edited yourself is left alone, and the
+  upgrade prints how to compare it with the new version.
+
 ## 2026.12.04.5 — Log shippers: choose the address agents send to
 
 ### Changed
