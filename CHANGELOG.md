@@ -1,5 +1,20 @@
 # Vexor — What's new
 
+## 2026.12.05.4 — OpenVMS hosts can be polled by a poller
+
+### New
+- An OpenVMS host pinned to a poller is now monitored from that poller: the
+  poller's own OpenVMS bridge (vexor-vms) receives the host's settings and
+  credentials from the master and runs the SSH/SNMP collection locally. Logs
+  are still shipped to the master's log server.
+- Settings → Pollers → Deploy over SSH has a new option, "Also install the
+  OpenVMS bridge", which installs vexor-vms on the poller from the Vexor
+  repository.
+- Moving the host back to the master (or to another poller) hands the host
+  over automatically within about a minute; the old bridge stops polling it.
+
+Packages: vexor-api / vexor-poller 386, vexor-ui 312, vexor-vms 56.
+
 ## 2026.12.05.3 — Poller deploy over SSH fixed
 
 - **Fixed:** "Deploy over SSH" for pollers failed with a database error on installs whose
