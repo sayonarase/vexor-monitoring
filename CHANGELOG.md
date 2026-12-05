@@ -1,5 +1,15 @@
 # Vexor — What's new
 
+## 2026.12.05.3 — Poller deploy over SSH fixed
+
+- **Fixed:** "Deploy over SSH" for pollers failed with a database error on installs whose
+  schema came from the baseline (token column too short for the encrypted token). The
+  column is widened automatically on upgrade (vexor-api 384).
+- **Fixed:** host keys of SSH deploy targets are now stored reliably.
+- **Verified end to end:** a poller deployed from Vexor installs from the dnf repository,
+  reports its capabilities, fetches only credentials granted to it (kept in memory-backed
+  storage, 0600) and runs those checks itself; ungranted checks stay on the master.
+
 ## 2026.12.05.2 — Pollers and Linux agents update with dnf
 
 ### New
