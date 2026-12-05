@@ -1,5 +1,24 @@
 # Vexor — What's new
 
+## 2026.12.05.1 — Pollers: no silent gaps, capability check, credentials
+
+### New
+- Pollers report their agent version, operating system and which check
+  plugins they can actually run. Settings → Pollers shows this in a new
+  Agent column, including plugins that are broken on the poller.
+- "Where checks run" shows for every check whether it runs on a poller or
+  on the master, and why.
+- Pollers can be granted named credentials (SNMP and key files). They are
+  fetched on demand and kept only in memory-backed storage on the poller.
+
+### Improved
+- If a poller stops reporting, its checks turn UNKNOWN after five minutes
+  with a "Poller … silent since …" note, instead of silently keeping the
+  last state.
+- Checks a poller cannot run (missing plugin or credential) automatically
+  run on the master instead.
+- Disabling a poller hands its checks back to the master.
+
 ## 2026.12.04.10 — OpenVMS: five new checks
 
 ### New
