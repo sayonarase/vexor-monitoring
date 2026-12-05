@@ -1,5 +1,21 @@
 # Vexor — What's new
 
+## 2026.12.05.2 — Pollers and Linux agents update with dnf
+
+### New
+- Pollers and Linux agents deployed from Vexor now install as packages
+  (vexor-poller, vexor-agent) from the Vexor repository. After that, a
+  normal `dnf upgrade` on the machine keeps them up to date.
+- Settings → Pollers can upgrade and uninstall a poller over SSH, reusing
+  the connection from the last deploy.
+- Pollers installed as a package show a "dnf" badge.
+
+### Improved
+- The poller access token is no longer passed on the SSH command line.
+- The manual poller install instructions include the dnf commands.
+- Machines without access to the Vexor repository (other than EL10) still
+  get the previous script-based install.
+
 ## 2026.12.05.1 — Pollers: no silent gaps, capability check, credentials
 
 ### New
