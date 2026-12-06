@@ -1,5 +1,24 @@
 # Vexor — What's new
 
+## 2026.12.06.1 — Agent deploys and logs via pollers
+
+### New
+- Agent deploys can run from a poller: NRPE (Linux), NSClient++ (Windows) and
+  the log shipper over SSH or SMB all have a "Deploy from" choice (automatic,
+  master or a specific poller). Useful when the master can't reach a network
+  segment directly.
+- Pollers can act as a gateway: monitored hosts can send logs (HTTPS and
+  syslog) and agent traffic to the poller, which forwards them to the master
+  and buffers on disk if the master is unreachable.
+- Hosts can be switched between "via poller" and "direct to master", one host
+  at a time or all hosts of a poller. Existing agents are redeployed with the
+  new destination, so logs and checks keep flowing if a poller goes down.
+
+### Fixed
+- The Linux log shipper installer works on minimal hosts without sudo or the
+  hostname command.
+- Log shipper deploys over SSH use the server's ingest token automatically.
+
 ## 2026.12.05.4 — OpenVMS hosts can be polled by a poller
 
 ### New
