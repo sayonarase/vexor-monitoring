@@ -1,5 +1,13 @@
 # Vexor — What's new
 
+## 2026.12.06.2
+
+### Faster pages
+- Vexor now compresses pages and data with gzip. The web interface downloads about 70 % less, and service lists about 85 % less.
+- The notification bell and the problem list now fetch only problems, not every service. This makes a clear difference on servers with many checks.
+
+Upgrade with `dnf update vexor-ui`.
+
 ## 2026.12.06.1 — Agent deploys and logs via pollers
 
 ### New
