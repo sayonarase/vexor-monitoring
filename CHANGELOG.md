@@ -1,5 +1,12 @@
 # Vexor — What's new
 
+## 2026.12.07.1
+
+### MSSQL page
+- The "tempdb (MB)" and "Configuration (value in use)" cards now fit their column, so you no longer need to scroll sideways to see the values.
+
+Upgrade with `dnf update vexor-ui`.
+
 ## 2026.12.06.2
 
 ### Faster pages
