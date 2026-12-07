@@ -1,5 +1,30 @@
 # Vexor — What's new
 
+## 2026.12.08.1 — AI: your own model, log search and permissions
+
+### New
+- Connect the AI assistant to an internal or self-hosted model: choose
+  "Internal / self-hosted (OpenAI-compatible)" under Settings → AI providers and
+  enter the server's `/v1` URL (vLLM, LM Studio, LocalAI, Ollama, llama.cpp,
+  LiteLLM and similar). API key is optional; extra headers, your own CA
+  certificate and a longer timeout can be set.
+- If the model is in a network only a poller can reach, route AI calls through
+  that poller (requires vexor-poller 0.5.0).
+- The assistant can search the log server (read-only): ask for example
+  *"which hosts logged authentication failures today?"*.
+- AI permissions per role: chat, log search, actions that change
+  configuration, and AI administration. Defaults: admins everything, operators
+  chat, logs and actions, viewers nothing. Keycloak/LDAP groups map to roles by
+  name. The AI audit log now shows which user did what.
+- New help page "AI assistant".
+
+### Changed
+- With a cloud AI provider, log content is only sent to the provider (log
+  search and "Analyze with AI") after an admin turns on "Allow log data to the
+  cloud provider". Local and self-hosted models are not affected.
+
+Upgrade with `dnf update vexor-api vexor-ui vexor-logs` (and `vexor-poller` on pollers).
+
 ## 2026.12.07.1
 
 ### MSSQL page
