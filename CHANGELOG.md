@@ -1,5 +1,14 @@
 # Vexor — What's new
 
+## 2026.12.08.4 — AI chat answers properly
+
+- After you press **Run** on a tool the assistant suggests, the model now reads the result and answers your question, instead of only showing the raw tool output.
+- Reasoning models (such as those that "think" before answering) no longer leave an empty reply: Vexor strips the thinking, retries with a larger budget, and otherwise explains why no answer came back.
+- The assistant answers in the language you ask in.
+- The AI Assistant header shows the model actually in use, also when it is picked automatically.
+
+Update with `dnf update vexor-api vexor-ui`.
+
 ## 2026.12.08.3 — Pick the AI model from a list
 
 ### Improved
