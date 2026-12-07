@@ -1,5 +1,13 @@
 # Vexor — What's new
 
+## 2026.12.08.3 — Pick the AI model from a list
+
+### Improved
+- Settings → AI providers: for your own model server, Vexor now lists the
+  models the server offers. Pick one from the list, or leave it on Automatic.
+  The page shows which model is in use, and you can still type a model name
+  by hand.
+
 ## 2026.12.08.2 — AI only uses data Vexor has collected
 
 ### Changed
