@@ -1,5 +1,16 @@
 # Vexor — What's new
 
+## 2026.12.08.2 — AI only uses data Vexor has collected
+
+### Changed
+- The AI assistant answers only from data Vexor has already collected (status,
+  check results, logs). It never connects to monitored systems itself or uses
+  stored credentials to fetch missing data.
+- The assistant can still add hosts and checks, but only with existing check
+  commands. Checks that run a free-form SQL query, a remote shell command
+  (check_by_ssh), SNMP extend scripts or custom JSON/XPath probes are refused
+  for the AI. You can still add them from the GUI.
+
 ## 2026.12.08.1 — AI: your own model, log search and permissions
 
 ### New
