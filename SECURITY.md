@@ -20,8 +20,7 @@ Send vulnerability reports privately by one of these channels:
 1. **GitHub Security Advisory** — use the **Security** tab → *Report a
    vulnerability* on this repository. This creates a private advisory only
    maintainers can see.
-2. **Email** — `security@vexor.local` (PGP key in `docs/security-pgp.asc`
-   if/when published).
+2. **Email** — `vexormon@sayonara.se`.
 
 Include:
 
