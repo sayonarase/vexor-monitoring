@@ -1,5 +1,19 @@
 # Vexor — What's new
 
+## 2026.12.12.1 — Security updates for metrics and log storage
+
+### Security
+- VictoriaMetrics 1.158.0 (performance data storage) and VictoriaLogs 1.56.0
+  (log server) include upstream security fixes. Graphs, perfdata and log
+  search work as before.
+- Security reports now go to vexormon@sayonara.se (see SECURITY.md).
+
+### Fixed
+- Docker/demo image: performance graphs no longer stop working after an image
+  update changes internal user IDs; volume ownership is repaired at every start.
+
+Update with `dnf update vexor-victoriametrics vexor-victorialogs`.
+
 ## 2026.12.08.4 — AI chat answers properly
 
 - After you press **Run** on a tool the assistant suggests, the model now reads the result and answers your question, instead of only showing the raw tool output.
