@@ -7,8 +7,9 @@
   before.
 - Vector 0.64.0 (log shipper) on the server and in the Windows/Linux log
   shipper deploy. Existing log configuration works unchanged.
-- NSClient++ 0.29.0 is available under Configure → Agents → Versions. It is
-  not yet the default agent; activate it there to roll it out.
+- NSClient++ 0.29.0 is now the default Windows agent (tested on Windows
+  Server 2025). Push the agent again from Configure → Agents to upgrade
+  existing hosts; 0.28.1 stays available for rollback under Versions.
 
 ### Improved
 - Updated libraries in the API, web UI and OpenVMS bridge (FastAPI,
