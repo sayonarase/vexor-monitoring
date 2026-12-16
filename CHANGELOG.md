@@ -1,5 +1,16 @@
 # Vexor — What's new
 
+## 2026.12.16.2 — Windows agent fixes
+
+### Fixed
+- The "Scheduled task status" check on Windows hosts now works (it answered
+  "Unknown command" because the agent module was not loaded).
+- The Windows agent's hourly self-update task now actually runs. Before, it
+  failed on every attempt, so agents only got script updates when pushed again.
+
+Update with `dnf update vexor-api`, then push the agent again from
+Configure → Agents to each Windows host to get both fixes.
+
 ## 2026.12.16.1 — Security and maintenance updates
 
 ### Security
