@@ -1,5 +1,21 @@
 # Vexor — What's new
 
+## 2026.12.16.1 — Security and maintenance updates
+
+### Security
+- Keycloak 26.8.3 (login server) with upstream security fixes. Login works as
+  before.
+- Vector 0.64.0 (log shipper) on the server and in the Windows/Linux log
+  shipper deploy. Existing log configuration works unchanged.
+- NSClient++ 0.29.0 is available under Configure → Agents → Versions. It is
+  not yet the default agent; activate it there to roll it out.
+
+### Improved
+- Updated libraries in the API, web UI and OpenVMS bridge (FastAPI,
+  SQLAlchemy, pysnmp, React Query and others). No functional changes.
+
+Update with `dnf update vexor-keycloak vexor-vector vexor-logs vexor-api vexor-ui vexor-vms`.
+
 ## 2026.12.12.1 — Security updates for metrics and log storage
 
 ### Security
