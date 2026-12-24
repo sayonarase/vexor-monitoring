@@ -1,5 +1,23 @@
 # Vexor — What's new
 
+## 2026.12.24.1 — Security updates
+
+### Security
+- Keycloak 26.8.4 (login server) closes 18 security advisories, among them
+  redirect URI and PKCE bypasses and token issuance for disabled users.
+  Login works as before.
+- VictoriaMetrics 1.159.0 (performance data storage) is built with a newer Go
+  release that includes security fixes. Graphs and perfdata work as before.
+- Updated libraries in the API and OpenVMS bridge, including a security fix in
+  the MariaDB driver (asyncmy 0.3.0).
+
+### Improved
+- Updated web UI libraries (Mantine, icons, graphs). No functional changes.
+- The OpenVMS help page now includes the clock, crash dump, SSH, security
+  audit and cluster checks.
+
+Update with `dnf update vexor-keycloak vexor-victoriametrics vexor-api vexor-ui vexor-vms`.
+
 ## 2026.12.16.2 — Windows agent fixes
 
 ### Fixed
