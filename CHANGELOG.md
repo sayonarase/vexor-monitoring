@@ -1,5 +1,14 @@
 # Vexor — What's new
 
+## 2026.12.26.1 — Security update for log storage
+
+### Security
+- VictoriaLogs 1.57.0 (log server) blocks cross-site requests from a browser
+  to its delete and maintenance endpoints. Log search, log checks and
+  retention work as before.
+
+Update with `dnf update vexor-victorialogs`.
+
 ## 2026.12.24.1 — Security updates
 
 ### Security
