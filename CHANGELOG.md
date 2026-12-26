@@ -1,5 +1,12 @@
 # Vexor — What's new
 
+## 2026.12.26.3 — Library upgrades
+
+- Custom dashboards now run on react-grid-layout 3, which handles widget dragging more smoothly. The look and behaviour are unchanged.
+- Bundled web fonts updated to Fontsource 6.
+- API updated to python-dateutil 4.
+- Update with `dnf update vexor-api vexor-ui`.
+
 ## 2026.12.26.2 — Security and dependency refresh
 
 - Operating system security updates installed on the build and package host (kernel, glibc, OpenSSL and others).
