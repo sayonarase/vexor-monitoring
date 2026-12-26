@@ -1,5 +1,11 @@
 # Vexor — What's new
 
+## 2026.12.26.7 — More help guides
+
+- Help & documentation has nine new guides: Adding hosts, scanning and discovery; Notifications and alerting; Reports and SLA; Log management; Users, roles and sign-in; Integrations; Network devices and SNMP; Distributed pollers; and Self-monitoring (vexor-self).
+- The overview page now lists every guide, and older guides were corrected where they described menu paths or behaviour that has changed.
+- Help & documentation now has its own section at the bottom of the menu for every user (before, only admins saw it in the menu; others had to use the user menu).
+- Update with `dnf update vexor-api vexor-ui`.
 ## 2026.12.26.6 — Consistent names and directions
 
 - Every page title now matches its menu entry (for example "Installed plugins", "Network config backups", "Deploy agents"). "Shippers" is now "Log shippers" and "Templates" is "Host templates".
