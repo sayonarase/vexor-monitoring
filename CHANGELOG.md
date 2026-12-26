@@ -1,5 +1,15 @@
 # Vexor — What's new
 
+## 2026.12.26.8 — Fixes from the help review
+
+- Notifications: alarm actions now run automatically when an alert matches. Policies match exact states (Critical, Warning, Unknown, Down, Unreachable, Recovery) and full wildcard patterns for hosts and services. Escalations respect mute rules, quiet hours and rate limits, and "re-notify at most N times" works. Log alerts go to the chosen contact group. Snooze is available in the bulk actions bar.
+- Reports and SLA: summaries, combined views and PDFs honour "exclude planned downtime" and business hours. WARNING no longer counts as available unless you switch it on. Report schedule times are shown in UTC.
+- Discovery: only the checks you tick are imported, and they wait for Activate. Re-scan works for SNMP devices. The op5 import also brings over contacts and contact groups. Network scans also probe SNMP and NTP over UDP.
+- Pollers can be edited, enabled and disabled from the GUI.
+- Sign-in: local users can sign in at /login/local, with two-factor codes and single-use recovery codes. Keycloak gets brute-force protection automatically.
+- Cloud agent credentials are stored encrypted. Inbound webhooks support HMAC, bearer token or URL token authentication.
+- SNMP traps now arrive as Events and can update services. snmptrapd is enabled and UDP 162 is opened. Custom MIBs go in /etc/vexor/mibs. The SNMP wizard no longer falls back to "public" silently and shows save errors. New check_nwc_health commands are available for switches and routers.
+- Update with `dnf update vexor-api vexor-ui vexor-naemon vexor-logs`.
 ## 2026.12.26.7 — More help guides
 
 - Help & documentation has nine new guides: Adding hosts, scanning and discovery; Notifications and alerting; Reports and SLA; Log management; Users, roles and sign-in; Integrations; Network devices and SNMP; Distributed pollers; and Self-monitoring (vexor-self).
