@@ -1,5 +1,14 @@
 # Vexor — What's new
 
+## 2026.12.26.5 — Clearer menu
+
+- Everything about notifications now lives in one place, Configure → Notifications: contacts, channels, policies, escalations, mute rules, the notification log and the notification audit.
+- "Data collection" is split into Plugins and Network & SNMP. Network config backups moved there from Monitoring.
+- AI providers moved to Administer → Platform. The audit log is a single entry under Administer.
+- The notification watchdog is now called "Delivery heartbeat".
+- Duplicate entries in the Logs section were removed (log reports are under Reports, log anomalies under Detection & prediction).
+- Old names still work in "Find in menu". Page addresses are unchanged.
+- Update with `dnf update vexor-ui`.
 ## 2026.12.26.4 — Self checks for pollers and backups
 
 - New self check "Pollers" on vexor-self: WARNING when a remote poller has been silent for more than 5 minutes (or never reported), CRITICAL after 15 minutes. Retired pollers should be disabled or deleted.
