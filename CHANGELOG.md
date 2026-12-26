@@ -1,5 +1,13 @@
 # Vexor — What's new
 
+## 2026.12.26.4 — Self checks for pollers and backups
+
+- New self check "Pollers" on vexor-self: WARNING when a remote poller has been silent for more than 5 minutes (or never reported), CRITICAL after 15 minutes. Retired pollers should be disabled or deleted.
+- Backups are now restore-tested every Sunday at 04:30: the newest backup is loaded into temporary MariaDB and PostgreSQL databases and checked (tables, hosts, Keycloak realms), then removed. The result is shown by the new self check "Backup restore test".
+- InfluxDB leftovers (packages, repo file and old data) are removed automatically 30 days after the VictoriaMetrics migration.
+- Fixed: API tokens created with an expiry date answered "Internal Server Error" when used.
+- Existing installs: run `/usr/libexec/vexor/install-self-monitor.sh` with an admin API token to add the two new self checks.
+- Update with `dnf update vexor-api`.
 ## 2026.12.26.3 — Library upgrades
 
 - Custom dashboards now run on react-grid-layout 3, which handles widget dragging more smoothly. The look and behaviour are unchanged.
