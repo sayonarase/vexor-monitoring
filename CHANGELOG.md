@@ -1,5 +1,11 @@
 # Vexor — What's new
 
+## 2026.12.26.2 — Security and dependency refresh
+
+- Operating system security updates installed on the build and package host (kernel, glibc, OpenSSL and others).
+- API, web UI and OpenVMS bridge rebuilt with the latest patch/minor versions of their libraries (FastAPI 0.168.5, Starlette 1.11.2, Uvicorn 0.58.0, ReportLab 5.2.0 and more). No functional changes.
+- Update with `dnf update vexor-api vexor-ui vexor-vms`.
+
 ## 2026.12.26.1 — Security update for log storage
 
 ### Security
