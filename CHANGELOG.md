@@ -1,5 +1,11 @@
 # Vexor — What's new
 
+## 2026.12.26.6 — Consistent names and directions
+
+- Every page title now matches its menu entry (for example "Installed plugins", "Network config backups", "Deploy agents"). "Shippers" is now "Log shippers" and "Templates" is "Host templates".
+- Hints, error messages and the help documentation now point to where things actually are in the menu (Configure → … / Administer → …) instead of old "Settings → …" paths.
+- The SNMP credentials page is now admin-only, matching the menu and the API.
+- Update with `dnf update vexor-ui vexor-api vexor-vms`.
 ## 2026.12.26.5 — Clearer menu
 
 - Everything about notifications now lives in one place, Configure → Notifications: contacts, channels, policies, escalations, mute rules, the notification log and the notification audit.
