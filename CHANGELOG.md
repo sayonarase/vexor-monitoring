@@ -1,5 +1,10 @@
 # Vexor — What's new
 
+## 2026.12.27.1 — Re-notification escalation and poller Activate
+
+- Notification policies: "Notify from notification #" now really works. Vexor gets Naemon's notification number (1 = first alert, 2 = first re-notification, and so on), so a policy set to 2 or higher only fires when a problem is still open after a re-notification. Escalation contacts join from that number + 1. Re-notification needs a re-notify interval on the host or service; it is off by default.
+- Pollers: editing, enabling, disabling or deleting a poller, or changing its credentials, now shows up as a pending change. Click Activate to move the checks between the master and the poller, like any other configuration change. A poller reporting new capabilities still applies automatically.
+- Update with `dnf update vexor-api vexor-ui vexor-naemon`.
 ## 2026.12.26.8 — Fixes from the help review
 
 - Notifications: alarm actions now run automatically when an alert matches. Policies match exact states (Critical, Warning, Unknown, Down, Unreachable, Recovery) and full wildcard patterns for hosts and services. Escalations respect mute rules, quiet hours and rate limits, and "re-notify at most N times" works. Log alerts go to the chosen contact group. Snooze is available in the bulk actions bar.
