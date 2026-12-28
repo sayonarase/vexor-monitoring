@@ -1,5 +1,11 @@
 # Vexor — What's new
 
+## 2026.12.28.1 — Backup schedule in the GUI
+
+- Backups: the new "Automatic backups" card on Administer → Data & recovery → Backups sets when the daily full backup and database dump run, turns either one on or off, and sets how many archives (or days of dumps) to keep. It shows when each job last ran, whether it succeeded, and when it runs next. Retention is now kept across restarts.
+- Housekeeping: changing the `schedule` time now really moves the nightly maintenance job. Before, the value was only stored.
+- Changing a time never starts a job straight away; the new time applies from its next occurrence.
+- Update with `dnf update vexor-api vexor-ui`.
 ## 2026.12.27.1 — Re-notification escalation and poller Activate
 
 - Notification policies: "Notify from notification #" now really works. Vexor gets Naemon's notification number (1 = first alert, 2 = first re-notification, and so on), so a policy set to 2 or higher only fires when a problem is still open after a re-notification. Escalation contacts join from that number + 1. Re-notification needs a re-notify interval on the host or service; it is off by default.
