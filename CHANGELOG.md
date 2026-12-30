@@ -1,5 +1,9 @@
 # Vexor — What's new
 
+## 2026.12.30.1 — Hints point to the current menu
+
+- Texts that tell you where to find a setting now use the current menu. The OpenVMS "Software updates (VSI)" check points to Configure → Integrations → OpenVMS for the VSI login. SNMP credential hints point to Administer → Secrets & credentials → SNMP credentials, AI hints to Administer → Platform → AI providers, and the interactive log agent installers to Logs → Log shippers. Help pages were corrected too.
+- Update with `dnf update vexor-api vexor-ui vexor-vms vexor-logs`.
 ## 2026.12.28.1 — Backup schedule in the GUI
 
 - Backups: the new "Automatic backups" card on Administer → Data & recovery → Backups sets when the daily full backup and database dump run, turns either one on or off, and sets how many archives (or days of dumps) to keep. It shows when each job last ran, whether it succeeded, and when it runs next. Retention is now kept across restarts.
