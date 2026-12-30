@@ -1,5 +1,11 @@
 # Vexor — What's new
 
+## 2026.12.30.2 — OpenVMS: see which files approach the version limit
+
+- OpenVMS "File version limit" can now be expanded to list each file with 1000 or more versions, highest first, with its state and how many versions are left before the 32767 limit. It also shows when the last scan ran and how to clean up.
+- The WARNING at 20000 versions now works. Before, only files above 25000 were collected, so the check went straight from OK to CRITICAL.
+- The daily disk scan now runs in the background in its own connection and is allowed to finish. Before, it was cut off after the poll time ran out, which gave a false OK and could leave a process running at full CPU on the OpenVMS host. If a scan does not finish, the check says so instead of reporting OK.
+- Update with `dnf update vexor-vms`.
 ## 2026.12.30.1 — Hints point to the current menu
 
 - Texts that tell you where to find a setting now use the current menu. The OpenVMS "Software updates (VSI)" check points to Configure → Integrations → OpenVMS for the VSI login. SNMP credential hints point to Administer → Secrets & credentials → SNMP credentials, AI hints to Administer → Platform → AI providers, and the interactive log agent installers to Logs → Log shippers. Help pages were corrected too.
